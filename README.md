@@ -29,3 +29,7 @@ Create a feature branch, commit focused changes, open a pull request, review the
 MIT. See [LICENSE](LICENSE).
 
 This is an AI-assisted internship practice project; the student should reproduce the commands and verify the results independently.
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24714344.svg)](https://doi.org/10.5281/zenodo.24714344)
